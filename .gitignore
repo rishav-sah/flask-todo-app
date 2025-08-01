@@ -12,3 +12,6 @@ instance/
 # Environment variables
 .flaskenv
 .env
+
+# Logs
+logs/
